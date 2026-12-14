@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="glass" x2="100%" y2="100%">
+      <stop stop-color="#67efff"/>
+      <stop offset=".55" stop-color="#79a8ff"/>
+      <stop offset="1" stop-color="#d7adff"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#070f22"/>
+  <g transform="rotate(-16 32 32)" fill="none" stroke="url(#glass)" stroke-width="3.2">
+    <ellipse cx="19" cy="32" rx="9" ry="21"/>
+    <ellipse cx="32" cy="32" rx="9" ry="21"/>
+    <ellipse cx="45" cy="32" rx="9" ry="21"/>
+    <path d="M3 32h58" stroke="#f3feff" stroke-width="2"/>
+  </g>
+</svg>
